@@ -1,0 +1,26 @@
+Review_ID,Date,Channel,Product,Rating,True_Sentiment,Primary_Complaint,Secondary_Complaint,Feedback_Text
+CF-001,2026-10-02,Amazon,AeroBuds Pro,2,Negative,Battery & Hardware,Delivery Delay,Battery drains from 100% to 20% in less than two hours. Also took 6 days to arrive despite 48-hour express promise.
+CF-002,2026-10-03,Website,VoltCharge 65W,5,Positive,None,None,"Compact charger, powers my laptop and phone simultaneously without overheating. Arrived in 24 hours."
+CF-003,2026-10-05,App Store,PulseWatch S2,2,Negative,App & Bluetooth Sync,None,"The watch hardware looks sleek, but the companion app disconnects every morning and loses my step count history."
+CF-004,2026-10-06,Support Ticket,AeroBuds Pro,1,Negative,Customer Support,Refund & Warranty,Left earbud stopped working within 3 weeks. Support chatbot looped me for 4 days with no human agent and no refund update.
+CF-005,2026-10-08,Amazon,PulseWatch S2,4,Positive,Battery & Hardware,None,Great AMOLED screen and accurate heart rate tracking during runs. Strap clasp feels a bit stiff at first though.
+CF-006,2026-10-09,Instagram,AeroBuds Pro,1,Negative,Delivery Delay,Packaging Damage,Great job taking 11 days to deliver a crushed box with a scratched charging case. Truly next-level express shipping!
+CF-007,2026-10-10,Website,VoltCharge 65W,3,Neutral,Delivery Delay,None,"Product works fine and charges fast, but courier tracking did not update for 4 days and delivery was late."
+CF-008,2026-10-12,Amazon,AeroBuds Pro,5,Positive,None,None,Active noise cancellation blocks out local train noise completely. Worth every rupee for daily commuting.
+CF-009,2026-10-13,Support Ticket,PulseWatch S2,1,Negative,Refund & Warranty,Customer Support,Raised a warranty claim on Oct 1 for a flickering screen. Still waiting for pickup confirmation after 12 days.
+CF-010,2026-10-14,App Store,PulseWatch S2,2,Negative,App & Bluetooth Sync,Battery & Hardware,"After the October firmware update, Bluetooth pairing fails on Android 15 and battery barely lasts a single day."
+CF-011,2026-10-16,Website,VoltCharge 65W,2,Negative,Packaging Damage,Customer Support,Received a charger with bent pins because there was zero bubble wrap inside the parcel. Support asked for 5 photos and went silent.
+CF-012,2026-10-18,Amazon,AeroBuds Pro,3,Neutral,App & Bluetooth Sync,None,"Sound quality and bass are impressive, however switching between my laptop and phone takes multiple manual resets."
+CF-013,2026-10-19,Website,PulseWatch S2,5,Positive,None,None,"Lightweight, comfortable for gym workouts, and the sleep score summary is easy to understand."
+CF-014,2026-10-21,Support Ticket,VoltCharge 65W,1,Negative,Refund & Warranty,None,"Returned a defective unit two weeks ago. Portal shows item received at warehouse, yet my ₹2,499 refund has not been processed."
+CF-015,2026-10-22,Amazon,AeroBuds Pro,2,Negative,Battery & Hardware,None,Right earbud battery dies 90 minutes earlier than the left one. Clearly a quality control issue.
+CF-016,2026-10-24,Instagram,PulseWatch S2,4,Positive,None,None,Love the matte black finish and bright outdoor display. Delivery reached Navi Mumbai within two days.
+CF-017,2026-10-26,Amazon,VoltCharge 65W,2,Negative,Battery & Hardware,None,Gets alarmingly hot after 30 minutes of charging my laptop and occasionally drops wattage on the second USB-C port.
+CF-018,2026-10-28,Support Ticket,AeroBuds Pro,1,Negative,Customer Support,Delivery Delay,Order stuck in transit for 8 days. Called customer care twice and both times the line disconnected after a 15-minute wait.
+CF-019,2026-10-30,App Store,PulseWatch S2,3,Neutral,App & Bluetooth Sync,None,"Watch itself is 5 stars, but the mobile app crashes whenever I try to export my weekly workout summary."
+CF-020,2026-11-01,Website,AeroBuds Pro,4,Positive,None,None,Clean audio and comfortable fit for long study sessions. Packaging was neat and included extra ear tips.
+CF-021,2026-11-03,Amazon,VoltCharge 65W,1,Negative,Delivery Delay,Packaging Damage,Delivered 5 days past the promised date and the outer seal was torn open. Felt like a refurbished item.
+CF-022,2026-11-05,Support Ticket,PulseWatch S2,2,Negative,Customer Support,Refund & Warranty,Tried cancelling within 10 minutes of ordering by mistake. No self-cancel button and support replied 36 hours later saying it already shipped.
+CF-023,2026-11-08,Website,AeroBuds Pro,5,Positive,None,None,Best earbuds in this price bracket. Microphone clarity during online classes and calls is super crisp.
+CF-024,2026-11-11,App Store,AeroBuds Pro,2,Negative,App & Bluetooth Sync,None,Equalizer settings in the AeroPulse app reset back to default every time I put the buds back in the case.
+CF-025,2026-11-14,Amazon,VoltCharge 65W,4,Positive,None,None,Solid build quality and braided cable is a nice bonus. Charges my phone from 15% to 80% in under 35 minutes.

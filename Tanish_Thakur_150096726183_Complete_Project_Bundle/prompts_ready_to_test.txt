@@ -1,0 +1,124 @@
+================================================================================
+AI CUSTOMER FEEDBACK ANALYSIS — COPY-PASTE PROMPT PACK FOR SCREENSHOTS
+Student: Tanish Thakur | ID: 150096726183 | Course: B.Tech CSE (ITM Skills Univ.)
+================================================================================
+
+HOW TO USE THIS FILE (Takes ~10 minutes total for authentic live screenshots):
+1. Copy the SAMPLE DATASET block below whenever a prompt says [PASTE DATASET].
+2. Run Prompt 1 & Prompt 2 in ChatGPT (capture 1 screenshot showing Zero-Shot vs One-Shot).
+3. Run Prompt 3 & Prompt 5 in Google Gemini (capture 1 screenshot showing Few-Shot + Contextual SLA analysis).
+4. Run Prompt 4 in Claude (capture 1 screenshot showing Role-Based CX Executive Action Plan).
+5. Upload 'customer_feedback_dataset.csv' into Google NotebookLM and run Prompt 6 (capture 1 screenshot showing grounded verification with citations).
+6. Paste your 4–5 screenshots into the blue placeholder boxes inside the Word Report (.docx).
+
+--------------------------------------------------------------------------------
+[SAMPLE DATASET — 25 CUSTOMER REVIEWS FOR AEROPULSE ELECTRONICS]
+--------------------------------------------------------------------------------
+CF-001 | 2026-10-02 | Amazon | AeroBuds Pro | 2★ | "Battery drains from 100% to 20% in less than two hours. Also took 6 days to arrive despite 48-hour express promise."
+CF-002 | 2026-10-03 | Website | VoltCharge 65W | 5★ | "Compact charger, powers my laptop and phone simultaneously without overheating. Arrived in 24 hours."
+CF-003 | 2026-10-05 | App Store | PulseWatch S2 | 2★ | "The watch hardware looks sleek, but the companion app disconnects every morning and loses my step count history."
+CF-004 | 2026-10-06 | Support Ticket | AeroBuds Pro | 1★ | "Left earbud stopped working within 3 weeks. Support chatbot looped me for 4 days with no human agent and no refund update."
+CF-005 | 2026-10-08 | Amazon | PulseWatch S2 | 4★ | "Great AMOLED screen and accurate heart rate tracking during runs. Strap clasp feels a bit stiff at first though."
+CF-006 | 2026-10-09 | Instagram | AeroBuds Pro | 1★ | "Great job taking 11 days to deliver a crushed box with a scratched charging case. Truly next-level express shipping!"
+CF-007 | 2026-10-10 | Website | VoltCharge 65W | 3★ | "Product works fine and charges fast, but courier tracking did not update for 4 days and delivery was late."
+CF-008 | 2026-10-12 | Amazon | AeroBuds Pro | 5★ | "Active noise cancellation blocks out local train noise completely. Worth every rupee for daily commuting."
+CF-009 | 2026-10-13 | Support Ticket | PulseWatch S2 | 1★ | "Raised a warranty claim on Oct 1 for a flickering screen. Still waiting for pickup confirmation after 12 days."
+CF-010 | 2026-10-14 | App Store | PulseWatch S2 | 2★ | "After the October firmware update, Bluetooth pairing fails on Android 15 and battery barely lasts a single day."
+CF-011 | 2026-10-16 | Website | VoltCharge 65W | 2★ | "Received a charger with bent pins because there was zero bubble wrap inside the parcel. Support asked for 5 photos and went silent."
+CF-012 | 2026-10-18 | Amazon | AeroBuds Pro | 3★ | "Sound quality and bass are impressive, however switching between my laptop and phone takes multiple manual resets."
+CF-013 | 2026-10-19 | Website | PulseWatch S2 | 5★ | "Lightweight, comfortable for gym workouts, and the sleep score summary is easy to understand."
+CF-014 | 2026-10-21 | Support Ticket | VoltCharge 65W | 1★ | "Returned a defective unit two weeks ago. Portal shows item received at warehouse, yet my ₹2,499 refund has not been processed."
+CF-015 | 2026-10-22 | Amazon | AeroBuds Pro | 2★ | "Right earbud battery dies 90 minutes earlier than the left one. Clearly a quality control issue."
+CF-016 | 2026-10-24 | Instagram | PulseWatch S2 | 4★ | "Love the matte black finish and bright outdoor display. Delivery reached Navi Mumbai within two days."
+CF-017 | 2026-10-26 | Amazon | VoltCharge 65W | 2★ | "Gets alarmingly hot after 30 minutes of charging my laptop and occasionally drops wattage on the second USB-C port."
+CF-018 | 2026-10-28 | Support Ticket | AeroBuds Pro | 1★ | "Order stuck in transit for 8 days. Called customer care twice and both times the line disconnected after a 15-minute wait."
+CF-019 | 2026-10-30 | App Store | PulseWatch S2 | 3★ | "Watch itself is 5 stars, but the mobile app crashes whenever I try to export my weekly workout summary."
+CF-020 | 2026-11-01 | Website | AeroBuds Pro | 4★ | "Clean audio and comfortable fit for long study sessions. Packaging was neat and included extra ear tips."
+CF-021 | 2026-11-03 | Amazon | VoltCharge 65W | 1★ | "Delivered 5 days past the promised date and the outer seal was torn open. Felt like a refurbished item."
+CF-022 | 2026-11-05 | Support Ticket | PulseWatch S2 | 2★ | "Tried cancelling within 10 minutes of ordering by mistake. No self-cancel button and support replied 36 hours later saying it already shipped."
+CF-023 | 2026-11-08 | Website | AeroBuds Pro | 5★ | "Best earbuds in this price bracket. Microphone clarity during online classes and calls is super crisp."
+CF-024 | 2026-11-11 | App Store | AeroBuds Pro | 2★ | "Equalizer settings in the AeroPulse app reset back to default every time I put the buds back in the case."
+CF-025 | 2026-11-14 | Amazon | VoltCharge 65W | 4★ | "Solid build quality and braided cable is a nice bonus. Charges my phone from 15% to 80% in under 35 minutes."
+
+================================================================================
+PROMPT 1 — ZERO-SHOT PROMPTING (Run in ChatGPT / Gemini as Baseline)
+================================================================================
+Analyze the following 25 customer reviews for AeroPulse Electronics. Identify the overall sentiment distribution, the most common customer complaints, and suggest improvements.
+
+[PASTE DATASET]
+
+================================================================================
+PROMPT 2 — ONE-SHOT PROMPTING (Run in ChatGPT to Enforce Structured Output)
+================================================================================
+Classify each customer review into Sentiment (Positive, Neutral, Negative), Primary Complaint Category (choose ONLY from: Battery & Hardware, Delivery Delay, App & Bluetooth Sync, Customer Support, Refund & Warranty, Packaging Damage, None), and Secondary Complaint Category (or None).
+
+Follow this exact output format shown in the example below:
+
+Example Input:
+CF-000 | 2026-10-01 | Amazon | AeroBuds Pro | 2★ | "Mic quality is poor and box arrived torn."
+Example Output:
+| CF-000 | Negative | Battery & Hardware | Packaging Damage | Mic defect + damaged box |
+
+Now classify all 25 reviews in a Markdown table without skipping any ID:
+
+[PASTE DATASET]
+
+================================================================================
+PROMPT 3 — FEW-SHOT PROMPTING (Run in Google Gemini — Handles Sarcasm & Nuance)
+================================================================================
+You are classifying multi-channel customer feedback for AeroPulse Electronics. Pay close attention to sarcasm (e.g., praising slow shipping ironically = Negative) and mixed reviews (praising hardware while criticizing software = Neutral or Positive with a secondary issue).
+
+Use ONLY these exact categories: Battery & Hardware, Delivery Delay, App & Bluetooth Sync, Customer Support, Refund & Warranty, Packaging Damage, None.
+
+Example 1 (Sarcasm):
+Input: "Love waiting 10 days for a broken smartwatch, amazing service!"
+Output: Sentiment: Negative | Primary: Delivery Delay | Secondary: Battery & Hardware | Note: Sarcastic praise masks severe delivery and defect complaints.
+
+Example 2 (Mixed / Neutral):
+Input: "Sound is great, but app crashes every time I adjust EQ."
+Output: Sentiment: Neutral | Primary: App & Bluetooth Sync | Secondary: None | Note: Hardware praised, software instability lowers overall score.
+
+Example 3 (Positive with Minor Nitpick):
+Input: "Fantastic battery life and fast delivery, though the strap feels stiff initially."
+Output: Sentiment: Positive | Primary: Battery & Hardware | Secondary: None | Note: Overwhelmingly positive with minor ergonomic feedback.
+
+Now analyze all 25 reviews below. Output a table with columns: Review_ID, Sentiment, Primary_Complaint, Secondary_Complaint, Sarcasm_or_Nuance_Flag. At the end, provide exact counts per sentiment and per complaint category (counting both Primary and Secondary mentions).
+
+[PASTE DATASET]
+
+================================================================================
+PROMPT 4 — ROLE-BASED PROMPTING (Run in Claude for Executive Action Plan)
+================================================================================
+Act as a Senior Customer Experience (CX) Director and Product Operations Strategist for a direct-to-consumer consumer electronics brand in India.
+
+Based on the verified customer feedback analysis of AeroPulse Electronics (25 reviews; Avg Rating 2.68/5; 56% Negative; top complaints tied at 5 mentions each: Customer Support, App & Bluetooth Sync, Delivery Delay, Battery & Hardware; followed by Refund & Warranty with 4 mentions and Packaging Damage with 3 mentions):
+
+1. Diagnose the top 4 operational root causes linking complaints across products (AeroBuds Pro, PulseWatch S2, VoltCharge 65W).
+2. Create an Impact vs. Effort prioritization matrix.
+3. Propose a concrete 30-60-90 Day Improvement Roadmap with measurable KPI targets (e.g., CSAT, First Response Time, On-Time Delivery %, App Crash Rate).
+4. Keep recommendations practical, grounded strictly in the provided data, and cite specific Review_IDs as evidence.
+
+[PASTE DATASET]
+
+================================================================================
+PROMPT 5 — CONTEXTUAL PROMPTING (Run in Gemini with Company SLA Policy)
+================================================================================
+Context — AeroPulse Electronics Official Customer Policies (Q4 2026):
+- Delivery SLA: Express delivery within 48 hours (2 days) in metro cities; max 4 days pan-India.
+- Refund SLA: Refunds must be processed within 5 business days of warehouse receipt.
+- Support SLA: Live human escalation must be available within 15 minutes; email/ticket replies within 12 hours.
+- Warranty Policy: 1-year replacement warranty with doorstep pickup scheduled within 72 hours of claim.
+- Cancellation Policy: Self-service order cancellation allowed within 30 minutes of purchase.
+
+Task: Audit all 25 customer reviews strictly against these five company SLAs. Produce a "Policy Breach Audit Table" listing every Review_ID that violates an SLA, which exact SLA was breached, the severity (Critical / High / Medium), and the immediate remediation step required. Do not invent breaches not explicitly supported by the text.
+
+[PASTE DATASET]
+
+================================================================================
+PROMPT 6 — ITERATIVE & SELF-VERIFICATION PROMPT (Run in NotebookLM or Gemini)
+================================================================================
+Perform a strict verification audit of the 25 reviews in the uploaded source 'customer_feedback_dataset.csv':
+1. Confirm the exact total count of reviews (must equal 25) and list all Review_IDs for each Sentiment category (Negative, Neutral, Positive).
+2. Identify every review that contains sarcasm or mixed sentiment and quote the exact phrase from the source.
+3. Cross-check whether any complaint claims (e.g., pricing complaints, fake products, or missing accessories) appear in the dataset—if not present, explicitly state "NOT PRESENT IN DATA" to guard against hallucination.
+4. Compute the exact average star rating per product and per channel, showing the sum of ratings divided by count for each group.
